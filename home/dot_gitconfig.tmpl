@@ -60,3 +60,12 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
+
+# GitHub auth via gh (what `gh auth setup-git` writes). The empty helper resets
+# osxkeychain for these hosts so gh's token is used instead.
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential

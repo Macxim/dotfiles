@@ -4,6 +4,10 @@
 {{- $workEmail := promptStringOnce . "workEmail" "Work git email (Ruby Labs)" -}}
 {{- $workDir := promptStringOnce . "workDir" "Directory for work repos (gets work email)" "~/Work" -}}
 
+# Remember where the repo lives, so `chezmoi cd` / `chezmoi update` / `df.` work
+# after `chezmoi init --source ~/.dotfiles` (the --source flag isn't persisted).
+sourceDir = {{ .chezmoi.workingTree | quote }}
+
 [data]
     name = {{ $name | quote }}
     email = {{ $email | quote }}

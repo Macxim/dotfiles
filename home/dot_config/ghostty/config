@@ -1,5 +1,6 @@
 # ~/.config/ghostty/config
 # Reload after edits: Cmd+Shift+, — list built-in themes: `ghostty +list-themes`
+# Note: Ghostty has no inline comments — a `#` after a value becomes part of it.
 
 # ── Theme (change this one line to reskin everything) ────────────────────────
 theme = tokyonight
@@ -7,12 +8,14 @@ theme = tokyonight
 # ── Font ─────────────────────────────────────────────────────────────────────
 font-family = "JetBrainsMono Nerd Font"
 font-size = 14
-font-thicken = true            # crisper glyphs on Retina
+# Crisper glyphs on Retina.
+font-thicken = true
 
 # ── Window ───────────────────────────────────────────────────────────────────
 window-padding-x = 12
 window-padding-y = 12
-window-save-state = always     # restore tabs/splits after quit
+# Restore tabs/splits after quit.
+window-save-state = always
 macos-titlebar-style = tabs
 background-opacity = 0.97
 background-blur = true
@@ -20,8 +23,10 @@ background-blur = true
 # ── Behaviour ────────────────────────────────────────────────────────────────
 cursor-style = bar
 mouse-hide-while-typing = true
-macos-option-as-alt = true     # lets Alt work as Meta in the shell
-confirm-close-surface = false  # no "are you sure" on Cmd+W
+# Lets Alt work as Meta in the shell.
+macos-option-as-alt = true
+# No "are you sure" on Cmd+W.
+confirm-close-surface = false
 copy-on-select = true
 
 # ── Keybindings (iTerm-style split muscle memory) ────────────────────────────
