@@ -39,7 +39,6 @@ brew "pnpm"
 # Terminal & editors
 cask "ghostty"
 cask "visual-studio-code"
-cask "cursor"
 
 # Design / work
 cask "figma"
