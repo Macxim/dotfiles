@@ -20,6 +20,9 @@ eval "$(fnm env --use-on-cd)"
 export PNPM_HOME="$HOME/Library/pnpm"
 case ":$PATH:" in *":$PNPM_HOME:"*) ;; *) export PATH="$PNPM_HOME:$PATH" ;; esac
 
+# ── Native installs (Claude Code) ────────────────────────────────────────────
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+
 # Project-local binaries first (so you rarely need `npx`).
 export PATH="./node_modules/.bin:$PATH"
 
