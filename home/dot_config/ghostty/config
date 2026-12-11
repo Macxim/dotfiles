@@ -28,6 +28,9 @@ macos-option-as-alt = true
 # No "are you sure" on Cmd+W.
 confirm-close-surface = false
 copy-on-select = true
+# On ssh: report TERM=xterm-256color to the server, and copy Ghostty's terminfo
+# there when possible (fixes "Error opening terminal: xterm-ghostty").
+shell-integration-features = ssh-env,ssh-terminfo
 
 # ── Keybindings (iTerm-style split muscle memory) ────────────────────────────
 keybind = cmd+d=new_split:right
